@@ -1,1 +1,5 @@
-# tailwind-2026
+# ✨ Tailwind
+
+```js
+npm create next-app tailwind-next
+```
